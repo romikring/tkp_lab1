@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ClientCpp2/ClientCpp2.vcxproj" Id="d5475dad-1f39-4c0f-9a70-215bf51af2b7" />
+  <Project Path="ClientLab1/ClientLab1.vcxproj" Id="f5fb8d3c-6eff-4f76-8395-1bd7a1cceb8f" />
+  <Project Path="ServerLb1/ServerLb1.vcxproj" Id="deea750f-9e3e-4515-8a31-843951d5a493" />
+</Solution>
